@@ -1,7 +1,8 @@
-import { useLayoutEffect, useRef, useState } from "react"
-import { useTranslate } from "../../../../../../../../../../../../../hooks/useTranslate"
+import { useEffect, useLayoutEffect, useRef, useState } from "react"
+import { useTranslate } from "../../../../../../../../../../../../../../hooks/useTranslate"
+import ReadMore from "./components/ReadMore"
 
-export default function Description({ desc }: { desc: string }) {
+export default function Description({ desc, onExpand }: { desc: string, onExpand: () => void }) {
 
     const { line } = useTranslate()
 
@@ -27,6 +28,12 @@ export default function Description({ desc }: { desc: string }) {
         return () => observer.disconnect()
     }, [text, expanded])
 
+    useEffect(() => {
+        if (expanded) {
+            onExpand()
+        }
+    }, [expanded, onExpand])
+
     return (
         <div className="flex flex-col items-start">
             <p ref={textRef} className={`text-xs sm:text-[13px] md:text-sm lg:text-[10px] xl:text-[11px] 2xl:text-xs font-medium tracking-wider leading-5 sm:leading-5.5 md:leading-6 lg:leading-4.5 xl:leading-5 2xl:leading-5.5 text-default ${expanded ? '' : 'line-clamp-3'}`}>
@@ -34,9 +41,7 @@ export default function Description({ desc }: { desc: string }) {
             </p>
             {
                 truncated &&
-                <button type="button" aria-expanded={expanded} className="text-xs sm:text-[13px] md:text-sm lg:text-[10px] xl:text-[11px] 2xl:text-xs font-semibold tracking-wider leading-5 sm:leading-5.5 md:leading-6 lg:leading-4.5 xl:leading-5 2xl:leading-5.5 text-action-brand" onClick={() => setExpanded((current) => !current)}>
-                    {line(expanded ? "readLess" : "readMore")}
-                </button>
+                <ReadMore expanded={expanded} onClick={() => setExpanded(current => !current)} />
             }
         </div>
     )

@@ -24,6 +24,10 @@
     @apply text-zinc-450 dark:text-zinc-350
 }
 
+@utility text-strong {
+    @apply text-zinc-600 dark:text-zinc-200;
+}
+
 @utility text-action {
     @apply cursor-pointer transition-all duration-200 ease-in-out text-zinc-500 hover:text-zinc-700 active:text-zinc-700 dark:text-zinc-300 dark:hover:text-zinc-100 dark:active:text-zinc-100;
 }
@@ -101,7 +105,7 @@
 }
 
 @utility border-active {
-    @apply border-zinc-400/90 dark:border-zinc-700/90
+    @apply border-zinc-400/80 dark:border-zinc-700/80
 }
 
 /* Actions */
@@ -136,4 +140,8 @@
 
 @utility action-active {
     @apply cursor-pointer transition-all duration-200 ease-in-out bg-zinc-100 dark:bg-[#1a1a1d];
+}
+
+@utility action-selected {
+    @apply cursor-pointer transition-all duration-200 ease-in-out bg-zinc-100 hover:bg-zinc-100 active:bg-white dark:bg-[#0c0c0e] dark:hover:bg-[#0c0c0e] dark:active:bg-[#0f0f11];
 }

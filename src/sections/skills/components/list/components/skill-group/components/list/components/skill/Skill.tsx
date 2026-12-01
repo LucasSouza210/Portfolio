@@ -1,5 +1,5 @@
-import useDropdown from "../../../../../../../../../../hooks/ui/useDropdown"
 import type { Tech } from "../../../../../../../../../../utils/constants"
+import useDropdown from "../../../../../../../../../../hooks/ui/useDropdown"
 import Card from "./components/card/Card"
 import Dropdown from "./components/dropdown/Dropdown"
 
@@ -9,9 +9,7 @@ export default function Skill({ skill, align, column }: { skill: Tech, align: 's
 
     return (
         <div ref={ref}>
-            <div className="flex justify-center">
-                <Card skill={skill} toggle={toggle} open={open} />
-            </div>
+            <Card skill={skill} toggle={toggle} open={open} />
             <Dropdown open={open} align={align} column={column} skill={skill} />
         </div>
     )
