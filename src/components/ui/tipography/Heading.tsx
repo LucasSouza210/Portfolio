@@ -5,7 +5,7 @@ export default function Heading({ text, translate = true, className }: { text: s
     const { line } = useTranslate()
 
     return (
-        <p className={`text-lg sm:text-[19px] md:text-xl lg:text-sm xl:text-base 2xl:text-lg font-medium tracking-wider text-title ${className}`}>
+        <p className={`font-medium tracking-wider text-title ${className ?? 'text-base sm:text-lg md:text-xl lg:text-xs xl:text-sm 2xl:text-base'}`}>
             {
                 translate ? line(text) : text
             }
