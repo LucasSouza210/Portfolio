@@ -13,7 +13,7 @@ export default function MenuButton() {
 
     return (
         <UtilityButton menu label="ariaOpenMenu" onClick={handleOpen}>
-            <IoMenu className="size-6 sm:size-6.75 md:size-7.5" />
+            <IoMenu className="size-7 sm:size-7.5 md:size-8" />
         </UtilityButton>
     )
 }   

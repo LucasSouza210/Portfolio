@@ -1,5 +1,5 @@
 import { useTranslate } from "../../../hooks/useTranslate"
-import image from "../../../assets/images/20261101_205328(2).jpg"
+import image from "../../../assets/images/hero.jpg"
 
 export default function HeroImage() {
 

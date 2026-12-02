@@ -1,5 +1,5 @@
 import { useTranslate } from "../../../../../hooks/useTranslate"
-import avatar from "../../../../../assets/images/portfolioAbout.jpeg"
+import avatar from "../../../../../assets/images/about.jpeg"
 
 export default function Avatar() {
 

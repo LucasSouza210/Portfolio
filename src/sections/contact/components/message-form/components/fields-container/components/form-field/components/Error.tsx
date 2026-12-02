@@ -23,7 +23,7 @@ export default function Error({ error }: { error: FieldError }) {
 
     return (
         <motion.div ref={ref} variants={variants} initial="hidden" animate="visible" exit="hidden" transition={{ duration: 0.2, ease: 'easeOut' }} onAnimationComplete={handleAnimationComplete} className="overflow-hidden">
-            <p className="pt-2.5 sm:pt-2.75 md:pt-3 lg:pt-2 xl:pt-2.25 2xl:pt-2.5 text-xs sm:text-[13px] md:text-sm lg:text-[10px] xl:text-[11px] 2xl:text-xs font-medium tracking-wider text-red-500">
+            <p className="pt-2.5 sm:pt-2.75 md:pt-3 lg:pt-2 xl:pt-2.25 2xl:pt-2.5 text-xs sm:text-sm md:text-base lg:text-[10px] xl:text-[11px] 2xl:text-xs font-medium tracking-wider text-red-500">
                 {line(error.message ?? 'notInformed')}
             </p>
         </motion.div>
