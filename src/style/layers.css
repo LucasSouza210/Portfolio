@@ -145,3 +145,17 @@
 @utility action-selected {
     @apply cursor-pointer transition-all duration-200 ease-in-out bg-zinc-100 hover:bg-zinc-100 active:bg-white dark:bg-[#0c0c0e] dark:hover:bg-[#0c0c0e] dark:active:bg-[#0f0f11];
 }
+
+/* Focus */
+
+@utility focus-ring {
+    @apply focus-visible:outline-2 focus-visible:outline-solid  outline-indigo-500;
+}
+
+@utility focus-ring-inset {
+    @apply focus-visible:outline-2 focus-visible:outline-solid focus-visible:-outline-offset-2 outline-indigo-500 dark:outline-indigo-400;
+}
+
+@utility focus-ring-inverse {
+    @apply focus-visible:outline-2 focus-visible:outline-solid focus-visible:outline-offset-2 outline-white;
+}

@@ -30,10 +30,13 @@ export default function Nav() {
 
         const navRect = nav.getBoundingClientRect()
         const itemRect = item.getBoundingClientRect()
+        const itemStyle = getComputedStyle(item)
+        const paddingLeft = parseFloat(itemStyle.paddingLeft)
+        const paddingRight = parseFloat(itemStyle.paddingRight)
 
         setIndicator({
-            left: itemRect.left - navRect.left,
-            width: itemRect.width
+            left: itemRect.left - navRect.left + paddingLeft,
+            width: itemRect.width - paddingLeft - paddingRight
         })
     }, [activeIndex])
 

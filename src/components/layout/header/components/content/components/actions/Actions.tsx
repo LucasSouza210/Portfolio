@@ -4,7 +4,7 @@ import MenuButton from "./components/MenuButton";
 
 export default function Actions() {
     return (
-        <div className="flex items-center lg:gap-2.5 xl:gap-3 2xl:gap-3.5">
+        <div className="flex items-center lg:gap-2 xl:gap-2.25 2xl:gap-2.5">
             <Lang/>
             <Mode />
             <MenuButton />
